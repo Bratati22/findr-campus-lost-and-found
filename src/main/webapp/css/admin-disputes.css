@@ -1,0 +1,279 @@
+
+.dispute-heading {
+    margin: 38px 0 30px;
+}
+
+.dispute-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #171717;
+    margin: 8px 0;
+}
+
+.dispute-heading h1 span {
+    color: #c9a34d;
+}
+
+.dispute-heading > p:last-child {
+    color: #777;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.disputes-panel {
+    background: #fff;
+    border: 1px solid #eee9df;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.035);
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.panel-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #171717;
+    margin: 0 0 6px;
+}
+
+.panel-heading p {
+    color: #888;
+    font-size: 13px;
+    margin: 0;
+}
+
+.dispute-count {
+    background: #f8eaea;
+    color: #a34c4c;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.disputes-list {
+    display: grid;
+    gap: 18px;
+}
+
+.dispute-card {
+    border: 1px solid #eee9df;
+    border-radius: 11px;
+    padding: 22px;
+    background: #fff;
+}
+
+.dispute-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.dispute-id {
+    color: #a34c4c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.dispute-top h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #222;
+    margin: 7px 0 4px;
+}
+
+.item-type {
+    color: #888;
+    font-size: 12px;
+    margin: 0;
+    text-transform: capitalize;
+}
+
+.disputed-label {
+    background: #f8eaea;
+    color: #a34c4c;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.dispute-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 18px 0;
+    margin-top: 18px;
+    border-top: 1px solid #f0eee9;
+    border-bottom: 1px solid #f0eee9;
+}
+
+.dispute-details small,
+.message-box small,
+.resolution-form label {
+    display: block;
+    color: #999;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.dispute-details strong {
+    color: #333;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.message-box {
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #faf9f6;
+}
+
+.message-box p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.resolution-form {
+    margin-top: 20px;
+}
+
+.resolution-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #e5e0d5;
+    border-radius: 8px;
+    background: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    resize: vertical;
+    outline: none;
+}
+
+.resolution-form textarea:focus {
+    border-color: #c9a34d;
+}
+
+.resolution-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.approve-btn,
+.reject-btn {
+    border: none;
+    border-radius: 7px;
+    padding: 10px 17px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.approve-btn {
+    background: #c9a34d;
+    color: #171717;
+}
+
+.approve-btn:hover {
+    background: #b58e3e;
+}
+
+.reject-btn {
+    background: #f8eaea;
+    color: #a34c4c;
+}
+
+.reject-btn:hover {
+    background: #f1dada;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 55px 20px;
+    background: #faf9f6;
+    border-radius: 10px;
+}
+
+.empty-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #edf5ec;
+    color: #477443;
+    font-size: 22px;
+}
+
+.empty-state h3 {
+    color: #222;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.empty-state p {
+    color: #888;
+    font-size: 13px;
+}
+
+.success-message,
+.info-message {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.success-message {
+    background: #edf5ec;
+    color: #477443;
+}
+
+.info-message {
+    background: #f8f0dc;
+    color: #98752e;
+}
+
+@media (max-width: 768px) {
+    .disputes-panel {
+        padding: 16px;
+    }
+
+    .dispute-heading h1 {
+        font-size: 30px;
+    }
+
+    .dispute-details {
+        grid-template-columns: 1fr;
+    }
+
+    .dispute-top {
+        flex-direction: column;
+    }
+
+    .resolution-actions {
+        flex-wrap: wrap;
+    }
+}

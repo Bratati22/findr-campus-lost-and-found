@@ -1,0 +1,370 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8f7f3;
+    color: #171614;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 76px;
+    background: #10100f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    color: #fff;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #c9a34d;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #dedbd3;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #d2aa50;
+}
+
+/* PAGE */
+
+.page {
+    max-width: 1100px;
+    margin: 48px auto;
+    padding: 0 24px 60px;
+}
+
+.heading {
+    margin-bottom: 30px;
+}
+
+.heading .tag {
+    color: #a47c32;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+}
+
+.heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    font-weight: 600;
+    margin: 10px 0 8px;
+    color: #171614;
+}
+
+.heading p {
+    color: #858078;
+    font-size: 14px;
+}
+
+/* FORM CARD */
+
+.form-card {
+    background: #fff;
+    border: 1px solid #eae7df;
+    border-radius: 17px;
+    padding: 38px;
+    box-shadow: 0 8px 28px rgba(30, 25, 15, .035);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 27px;
+    color: #171614;
+}
+
+/* FORM LAYOUT */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+    row-gap: 2px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #39352e;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #e8e4db;
+    background: #faf9f6;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: #292722;
+    outline: none;
+    transition: .2s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaa49a;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #c9a34d;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(201, 163, 77, .12);
+}
+
+select {
+    cursor: pointer;
+}
+
+textarea {
+    min-height: 125px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* IMAGE UPLOAD */
+
+.upload-box {
+    border: 1.5px dashed #d8c9a5;
+    border-radius: 12px;
+    background: #faf9f5;
+    padding: 30px 20px;
+    text-align: center;
+    transition: .2s ease;
+}
+
+.upload-box:hover {
+    border-color: #b58b3e;
+    background: #f7f4ec;
+}
+
+.upload-icon {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.upload-box strong {
+    display: block;
+    font-size: 14px;
+    color: #29251d;
+}
+
+.upload-box p {
+    font-size: 12px;
+    color: #999187;
+    margin-top: 7px;
+}
+
+.upload-box input {
+    display: block;
+    max-width: 340px;
+    margin: 17px auto 0;
+    background: #fff;
+    padding: 9px;
+    font-size: 12px;
+}
+
+/* SUBMIT */
+
+.submit-btn {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+    background: #11100e;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: .2s ease;
+}
+
+.submit-btn:hover {
+    background: #302719;
+    color: #e1bd70;
+    transform: translateY(-1px);
+}
+
+.note {
+    margin-top: 17px;
+    color: #999187;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+.page-footer {
+    text-align: center;
+    color: #aaa397;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+.page-footer span {
+    color: #c9a34d;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 18px 5%;
+        align-items: flex-start;
+        gap: 16px;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 17px;
+        flex-wrap: wrap;
+    }
+
+    .page {
+        margin-top: 30px;
+        padding: 0 16px 40px;
+    }
+
+    .form-card {
+        padding: 23px 19px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .full {
+        grid-column: auto;
+    }
+
+    .heading h1 {
+        font-size: 31px;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+
+/* =====================================
+   REPORT ITEM - FONT SIZE IMPROVEMENT
+   ===================================== */
+
+
+/* .heading .tag {
+    font-size: 12px;
+}
+
+.heading h1 {
+    font-size: 42px;
+}
+
+.heading p {
+    font-size: 16px;
+}
+
+
+.section-title {
+    font-size: 23px;
+}
+
+
+.form-card label {
+    font-size: 14px;
+}
+
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    font-size: 15px;
+    padding: 15px;
+}
+
+
+.form-card input::placeholder,
+.form-card textarea::placeholder {
+    font-size: 14px;
+}
+
+
+.upload-box strong {
+    font-size: 16px;
+}
+
+.upload-box p {
+    font-size: 14px;
+}
+
+.upload-box input {
+    font-size: 14px;
+}
+
+
+.submit-btn {
+    font-size: 16px;
+}
+
+
+.note,
+.page-footer {
+    font-size: 13px;
+}
+ */

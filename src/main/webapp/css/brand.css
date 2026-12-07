@@ -1,0 +1,28 @@
+
+/* Findr – shared brand identity */
+
+.findr-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.findr-brand-icon {
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    color: #c6a45c;
+    display: block;
+}
+
+.findr-brand:hover {
+    color: #ffffff;
+    text-decoration: none;
+}

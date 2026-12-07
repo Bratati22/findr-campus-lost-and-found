@@ -1,0 +1,245 @@
+.page-heading {
+    margin: 38px 0 30px;
+}
+
+.page-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #171717;
+    margin: 8px 0;
+}
+
+.page-heading h1 span {
+    color: #c9a34d;
+}
+
+.page-heading > p:last-child {
+    color: #777;
+    margin-top: 10px;
+}
+
+.reports-section {
+    background: #fff;
+    border: 1px solid #eee9df;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.035);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin: 0 0 6px;
+    color: #171717;
+}
+
+.section-heading p {
+    color: #888;
+    font-size: 13px;
+    margin: 0;
+}
+
+.report-count {
+    background: #f7f1e5;
+    color: #98752e;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+thead {
+    background: #f8f7f3;
+}
+
+th {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-align: left;
+    padding: 15px 12px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #f0eee9;
+    color: #555;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.item-cell {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 150px;
+}
+
+.item-cell img,
+.image-placeholder {
+    width: 43px;
+    height: 43px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.image-placeholder {
+    background: #f5eddd;
+    color: #b08a3b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.item-cell strong {
+    display: block;
+    color: #222;
+    font-size: 12px;
+}
+
+.item-cell small {
+    display: block;
+    color: #999;
+    margin-top: 4px;
+}
+
+.type-badge {
+    display: inline-block;
+    background: #f5eddd;
+    color: #98752e;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-size: 10px;
+    text-transform: capitalize;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.status-badge.active {
+    background: #edf5ec;
+    color: #477443;
+}
+
+.status-badge.closed {
+    background: #f1eeee;
+    color: #777;
+}
+
+.status-form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.status-form select {
+    padding: 7px;
+    border: 1px solid #e5e0d5;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 11px;
+    outline: none;
+}
+
+.status-form button {
+    background: #c9a34d;
+    color: #111;
+    border: none;
+    padding: 8px 11px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.status-form button:hover {
+    background: #b58e3e;
+}
+
+.details-row td {
+    background: #fcfbf8;
+    color: #777;
+    font-size: 11px;
+    padding: 11px 15px;
+}
+
+.details-row strong {
+    color: #333;
+    margin-right: 5px;
+}
+
+.contact-detail {
+    margin-left: 18px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 55px 20px;
+    background: #faf9f6;
+    border-radius: 10px;
+}
+
+.empty-state h3 {
+    color: #222;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.empty-state p {
+    color: #888;
+    font-size: 13px;
+}
+
+.success-message {
+    background: #edf5ec;
+    color: #477443;
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .reports-section {
+        padding: 16px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
